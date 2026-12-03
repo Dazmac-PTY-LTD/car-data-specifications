@@ -46338,8 +46338,10 @@ id,brand,model,generation,model_year,engine,powertrain,power_hp,power_rpm,fuel,b
 44662,MG,MG5,MG5 EV,2021,Long Range 61.1 kWh (156 Hp),BEV (Electric Vehicle),,,Electricity,Station wagon (estate),5,2021,2022,4544,1818,1543,1550-1565,2023-01-03 11:17:50
 44246,MG,Marvel R,Marvel R,2022,70 kWh (180 Hp) Electric,BEV (Electric Vehicle),,,Electricity,"Coupe, SUV (Sport Utility Vehicle)",5,2021,,4674,1919,1618,1810,2026-10-12 09:13:09
 44247,MG,Marvel R,Marvel R,2022,70 kWh (288 Hp) 4WD Electric,BEV (Electric Vehicle),,,Electricity,"Coupe, SUV (Sport Utility Vehicle)",5,2021,,4674,1919,1618,1920,2026-10-12 09:13:31
-45869,MG,GT,GT II,2022,1.5L (114 Hp) iCVT,Internal Combustion engine,114,6000,Petrol (Gasoline),Sedan,5,2021,,4675,1842,1473,1260,2023-05-12 15:02:41
-45870,MG,GT,GT II,2022,1.5L Turbo (162 Hp) DCT,Internal Combustion engine,162,5600,Petrol (Gasoline),Sedan,5,2021,,4675,1842,1480,1318,2023-05-12 15:02:40
+58185,MG,GT,GT II (facelift 2026),2026,1.5L (110 Hp) CVT,Internal Combustion engine,110,6000,Petrol (Gasoline),Sedan,5,2026,,4715,1842,1473,1260,2026-12-02 13:59:19
+58186,MG,GT,GT II (facelift 2026),2026,1.5L Turbo (170 Hp) DCT,Internal Combustion engine,170,5600,Petrol (Gasoline),Sedan,5,2026,,4715,1842,1473,1315,2026-12-02 13:59:20
+45869,MG,GT,GT II,2022,1.5L (114 Hp) iCVT,Internal Combustion engine,114,6000,Petrol (Gasoline),Sedan,5,2021,2026,4675,1842,1473,1260,2026-12-02 09:59:21
+45870,MG,GT,GT II,2022,1.5L Turbo (162 Hp) DCT,Internal Combustion engine,162,5600,Petrol (Gasoline),Sedan,5,2021,2026,4675,1842,1480,1318,2026-12-02 09:59:18
 45864,MG,GT,GT I,2015,1.5L (109 Hp),Internal Combustion engine,109,6000,Petrol (Gasoline),Sedan,5,2014,2019,4612,1804,1488,1245,2022-10-05 14:35:05
 45865,MG,GT,GT I,2015,1.5L (109 Hp) Automatic,Internal Combustion engine,109,6000,Petrol (Gasoline),Sedan,5,2014,2019,4612,1804,1488,1260,2022-10-05 14:35:05
 45866,MG,GT,GT I,2015,1.5T (129 Hp),Internal Combustion engine,129,5500,Petrol (Gasoline),Sedan,5,2014,2019,4612,1804,1488,1330,2022-10-05 14:35:05
@@ -56586,6 +56588,8 @@ id,brand,model,generation,model_year,engine,powertrain,power_hp,power_rpm,fuel,b
 57814,Leapmotor,A05,A05,2027,39.8 kWh (95 Hp) Electric,BEV (Electric Vehicle),,,Electricity,Hatchback,5,2026,,4200,1800,1560,1310,2026-09-10 16:16:52
 57815,Leapmotor,A05,A05,2027,53 kWh (122 Hp) Electric,BEV (Electric Vehicle),,,Electricity,Hatchback,5,2026,,4200,1800,1560,1420-1440,2026-09-10 16:16:52
 57816,Leapmotor,D99,D99,2027,1.5TD 80.3 kWh (408 Hp) Extended Range 4WD,REEV (Range-Extended Electric Vehicle),136,5000,Petrol / electricity,Minivan,7,2026,,5280,1995,1880-1900,2865-2965,2026-10-08 16:01:18
+58187,Leapmotor,B03,B03,2027,39.8 kWh (177 Hp) Electric,BEV (Electric Vehicle),,,Electricity,Hatchback,5,2026,,4175,1790,1550,1400,2026-12-02 13:59:20
+58188,Leapmotor,B03,B03,2027,53 kWh (197 Hp) Electric,BEV (Electric Vehicle),,,Electricity,Hatchback,5,2026,,4175,1790,1550,1500,2026-12-02 13:59:20
 49898,Forthing,T5 EVO,T5 EVO,2021,1.5 TD (197 Hp) DCT,Internal Combustion engine,197,5600,Petrol (Gasoline),SUV (Sport Utility Vehicle),5,2020,,4565,1860,1690,1500-1550,2023-10-06 16:19:59
 52998,Forthing,T5 EVO,T5 EVO,2021,HEV 1.5T (245 Hp) DCT,FHEV (Full Hybrid Electric Vehicle),190,5500,Petrol (Gasoline),SUV (Sport Utility Vehicle),5,2023,,4595,1865,1680,1700,2025-04-11 12:24:32
 49920,Forthing,Yacht/4 U-Tour,Yacht/4 U-Tour,2022,1.5 (197 Hp) DCT,Internal Combustion engine,197,5600,Petrol (Gasoline),MPV (Multi-Purpose Vehicle),7,2022,,4850,1900,1715,,2023-10-09 16:16:41

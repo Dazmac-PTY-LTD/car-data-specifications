@@ -2013,6 +2013,78 @@
             }
           ]
         }
+      },
+      {
+        "update": "2026-12-02 11:07:27",
+        "name": "B03",
+        "id": "4173",
+        "generations": {
+          "generation": [
+            {
+              "prototype": "0",
+              "update": "2026-12-02 11:08:17",
+              "name": "B03",
+              "modelYear": "2027",
+              "id": "11565",
+              "modifications": {
+                "modification": [
+                  {
+                    "id": "58187",
+                    "update": "2026-12-02 13:59:20",
+                    "brand": "Leapmotor",
+                    "model": "B03",
+                    "generation": "B03",
+                    "engine": "39.8 kWh (177 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2026",
+                    "coupe": "Hatchback",
+                    "coupeId": "8",
+                    "places": "5",
+                    "placesMin": "5",
+                    "length": "4175",
+                    "width": "1790",
+                    "widthOpenedMirrors": "2060",
+                    "height": "1550",
+                    "heightMin": "1550",
+                    "rideHeight": "145",
+                    "rideHeightMin": "145",
+                    "fuel": "Electricity",
+                    "fuelId": "6",
+                    "curbWeight": "1400",
+                    "curbWeightMin": "1400"
+                  },
+                  {
+                    "id": "58188",
+                    "update": "2026-12-02 13:59:20",
+                    "brand": "Leapmotor",
+                    "model": "B03",
+                    "generation": "B03",
+                    "engine": "53 kWh (197 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2026",
+                    "coupe": "Hatchback",
+                    "coupeId": "8",
+                    "places": "5",
+                    "placesMin": "5",
+                    "length": "4175",
+                    "width": "1790",
+                    "widthOpenedMirrors": "2060",
+                    "height": "1550",
+                    "heightMin": "1550",
+                    "rideHeight": "145",
+                    "rideHeightMin": "145",
+                    "fuel": "Electricity",
+                    "fuelId": "6",
+                    "curbWeight": "1500",
+                    "curbWeightMin": "1500"
+                  }
+                ]
+              }
+            }
+          ]
+        }
       }
     ]
   }
