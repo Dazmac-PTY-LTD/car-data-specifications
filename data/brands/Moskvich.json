@@ -1398,6 +1398,75 @@
             }
           ]
         }
+      },
+      {
+        "update": "2026-12-03 10:45:20",
+        "name": "M90",
+        "id": "4174",
+        "generations": {
+          "generation": [
+            {
+              "prototype": "0",
+              "update": "2026-12-03 10:48:31",
+              "name": "M90",
+              "modelYear": "2026",
+              "id": "11566",
+              "modifications": {
+                "modification": [
+                  {
+                    "id": "58194",
+                    "update": "2026-12-03 16:16:07",
+                    "brand": "Moskvich",
+                    "model": "M90",
+                    "generation": "M90",
+                    "engine": "2.0T (200 Hp) 4x4 Automatic",
+                    "powertrain": "Internal Combustion engine",
+                    "powertrainId": "1",
+                    "power": "200/5000-5500",
+                    "powerHp": "200",
+                    "powerRpm": "5000-5500",
+                    "powerRpmLow": "5000",
+                    "powerRpmHigh": "5500",
+                    "yearstart": "2026",
+                    "coupe": "SUV (Sport Utility Vehicle), Crossover",
+                    "coupeId": "9,10",
+                    "places": "7",
+                    "placesMin": "7",
+                    "length": "4983",
+                    "width": "1967",
+                    "height": "1778",
+                    "heightMin": "1778",
+                    "rideHeight": "190",
+                    "rideHeightMin": "190",
+                    "fuel": "Petrol (Gasoline)",
+                    "fuelId": "1",
+                    "curbWeight": "2104",
+                    "curbWeightMin": "2104"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "update": "2026-12-03 11:58:39",
+        "name": "M70",
+        "id": "4175",
+        "generations": {
+          "generation": [
+            {
+              "prototype": "0",
+              "update": "2026-12-03 11:59:11",
+              "name": "M70",
+              "modelYear": "2026",
+              "id": "11567",
+              "modifications": {
+                "modification": []
+              }
+            }
+          ]
+        }
       }
     ]
   }

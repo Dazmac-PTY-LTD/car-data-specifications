@@ -1,0 +1,154 @@
+{
+  "update": "2026-12-03 12:12:03",
+  "name": "Allview",
+  "id": "412",
+  "models": {
+    "model": [
+      {
+        "update": "2026-12-03 12:16:30",
+        "name": "4City",
+        "id": "4176",
+        "generations": {
+          "generation": [
+            {
+              "prototype": "0",
+              "update": "2026-12-03 12:17:25",
+              "name": "4City",
+              "modelYear": "2026",
+              "id": "11568",
+              "modifications": {
+                "modification": [
+                  {
+                    "id": "58189",
+                    "update": "2026-12-03 16:16:04",
+                    "brand": "Allview",
+                    "model": "4City",
+                    "generation": "4City",
+                    "engine": "16.2 kWh (20 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2026",
+                    "coupe": "Quadricycle",
+                    "coupeId": "22",
+                    "places": "4",
+                    "placesMin": "4",
+                    "length": "3230",
+                    "width": "1500",
+                    "height": "1580",
+                    "heightMin": "1580",
+                    "fuel": "Electricity",
+                    "fuelId": "6"
+                  },
+                  {
+                    "id": "58190",
+                    "update": "2026-12-03 16:16:04",
+                    "brand": "Allview",
+                    "model": "4City",
+                    "generation": "4City",
+                    "engine": "25 kWh (20 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2026",
+                    "coupe": "Quadricycle",
+                    "coupeId": "22",
+                    "places": "4",
+                    "placesMin": "4",
+                    "length": "3230",
+                    "width": "1500",
+                    "height": "1580",
+                    "heightMin": "1580",
+                    "fuel": "Electricity",
+                    "fuelId": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "update": "2026-12-03 12:18:42",
+        "name": "CityZEN",
+        "id": "4177",
+        "generations": {
+          "generation": [
+            {
+              "prototype": "0",
+              "update": "2026-12-03 12:19:48",
+              "name": "CityZEN",
+              "modelYear": "2025",
+              "id": "11569",
+              "modifications": {
+                "modification": [
+                  {
+                    "id": "58191",
+                    "update": "2026-12-03 16:16:04",
+                    "brand": "Allview",
+                    "model": "CityZEN",
+                    "generation": "CityZEN",
+                    "engine": "9.6 kWh (18 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2025",
+                    "coupe": "Quadricycle",
+                    "coupeId": "22",
+                    "places": "4",
+                    "placesMin": "4",
+                    "length": "3060",
+                    "widthOpenedMirrors": "1480",
+                    "height": "1585",
+                    "heightMin": "1585",
+                    "fuel": "Electricity",
+                    "fuelId": "6"
+                  },
+                  {
+                    "id": "58192",
+                    "update": "2026-12-03 16:16:04",
+                    "brand": "Allview",
+                    "model": "CityZEN",
+                    "generation": "CityZEN",
+                    "engine": "13.7 kWh (18 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2025",
+                    "coupe": "Quadricycle",
+                    "coupeId": "22",
+                    "places": "4",
+                    "placesMin": "4",
+                    "length": "3060",
+                    "widthOpenedMirrors": "1480",
+                    "height": "1585",
+                    "heightMin": "1585",
+                    "fuel": "Electricity",
+                    "fuelId": "6"
+                  },
+                  {
+                    "id": "58193",
+                    "update": "2026-12-03 16:16:04",
+                    "brand": "Allview",
+                    "model": "CityZEN",
+                    "generation": "CityZEN",
+                    "engine": "17.2 kWh (20 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2025",
+                    "coupe": "Quadricycle",
+                    "coupeId": "22",
+                    "places": "4",
+                    "placesMin": "4",
+                    "length": "3060",
+                    "widthOpenedMirrors": "1480",
+                    "height": "1585",
+                    "heightMin": "1585",
+                    "fuel": "Electricity",
+                    "fuelId": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
