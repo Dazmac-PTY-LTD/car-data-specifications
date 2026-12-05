@@ -30239,6 +30239,50 @@
             }
           ]
         }
+      },
+      {
+        "update": "2026-12-04 14:17:24",
+        "name": "Alpha",
+        "id": "4179",
+        "generations": {
+          "generation": [
+            {
+              "prototype": "0",
+              "update": "2026-12-04 14:17:40",
+              "name": "Alpha",
+              "modelYear": "2027",
+              "id": "11572",
+              "modifications": {
+                "modification": [
+                  {
+                    "id": "58200",
+                    "update": "2026-12-04 16:16:13",
+                    "brand": "Honda",
+                    "model": "Alpha",
+                    "generation": "Alpha",
+                    "engine": "51.3 kWh (165 Hp) Electric",
+                    "powertrain": "BEV (Electric Vehicle)",
+                    "powertrainId": "6",
+                    "yearstart": "2026",
+                    "coupe": "SUV (Sport Utility Vehicle), Crossover",
+                    "coupeId": "9,10",
+                    "places": "5",
+                    "placesMin": "5",
+                    "length": "4359",
+                    "width": "1810",
+                    "height": "1585",
+                    "heightMin": "1585",
+                    "fuel": "Electricity",
+                    "fuelId": "6",
+                    "curbWeight": "1625-1656",
+                    "curbWeightMin": "1625",
+                    "curbWeightMax": "1656"
+                  }
+                ]
+              }
+            }
+          ]
+        }
       }
     ]
   }
